@@ -1,0 +1,408 @@
+body {
+  margin: 0px;
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #e3f6ee;
+  color: #333333;
+  line-height: 1.6;
+  background-image: url("gambar/bghalaman.jpeg");
+}
+
+/* banner */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  background-color: #b9a3e3;
+}
+
+.tulisan-banner {
+  position: absolute;
+  left: 40px;
+  bottom: 25px;
+  color: white;
+  text-shadow: 2px 2px 4px #1f5f5b;
+}
+
+.isi {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* kotak isi */
+.bagian,
+.kesimpulan {
+  background-color: white;
+  border-top: 8px solid #ff9f80;
+  border-radius: 15px;
+  padding: 10px 25px 20px 25px;
+  margin-bottom: 30px;
+}
+
+.kesimpulan {
+  background-color: #fff1eb;
+  border-top-color: #b9a3e3;
+}
+
+.bagian h2,
+.kesimpulan h2 {
+  color: #1f5f5b;
+}
+
+/* kotak kecil */
+.grid-poin {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.poin {
+  background-color: #e3f6ee;
+  border-left: 6px solid #b9a3e3;
+  border-radius: 8px;
+  padding: 5px 15px 8px 15px;
+}
+
+.poin h3 {
+  margin: 8px 0 4px 0;
+  font-size: 16px;
+  color: #1f5f5b;
+}
+
+.poin p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* 2 foto sebelahan */
+.foto-dua {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.foto-dua figure {
+  flex: 1;
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+.foto-dua img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* poster di kiri, video + animasi di kanan */
+.poster-video {
+  display: flex;
+  gap: 25px;
+  align-items: stretch;         /* dua kolom sama tinggi */
+}
+
+.kolom-kanan {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.kotak-media {
+  flex: 1;
+  background-color: white;
+  border-top: 8px solid #b9a3e3;
+  border-radius: 15px;
+  padding: 10px 20px 20px 20px;
+  text-align: center;
+}
+
+.kotak-media h2 {
+  color: #1f5f5b;
+}
+
+.kotak-media img,
+.kotak-media iframe {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+}
+
+.kotak-media iframe {
+  height: 250px;
+}
+
+.keterangan {
+  font-size: 13px;
+}
+
+/* footer */
+.footer {
+  background-color: #1f5f5b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.foto-atas {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+/* bagian atas halaman penjelasan: foto kiri, teks kanan */
+.atas-penjelasan {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.kolom-foto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.kolom-foto img {
+  width: 70%;
+  height: 0;
+  flex: 1;
+  min-height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: #c9ebdc;
+}
+
+.kolom-teks {
+  flex: 2;
+}
+
+.kolom-teks .bagian:last-child {
+  margin-bottom: 0;
+}
+
+/* kotak judul studi kasus */
+.judul-kasus {
+  background-color: #1f5f5b;
+  color: white;
+  text-align: center;
+  border-radius: 15px;
+  padding: 10px 25px 20px 25px;
+  margin-bottom: 30px;
+}
+
+.judul-kasus p {
+  margin-bottom: 0;
+  color: #ff9f80;
+  font-weight: bold;
+}
+
+.judul-kasus h2 {
+  margin: 5px 0 0 0;
+}
+
+/* 2 kotak sebelahan */
+.dua-kolom {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.dua-kolom .bagian {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* kotak animasi SDGs 3 */
+.kotak-sdg3 {
+  flex: 1;                      /* mengisi sisa tinggi di bawah video */
+  background-color: #fff1eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;             /* hati dan gelombang tidak keluar kotak */
+}
+
+.lingkaran {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: 25px auto;
+}
+
+/* ikon berdetak seperti jantung */
+.ikon-sdg3 {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  animation: detak 1.4s infinite;
+}
+
+/* 2 gelombang di belakang ikon */
+.lingkaran::before,
+.lingkaran::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 4px solid #4c9f38;
+  border-radius: 15px;
+  animation: gelombang 2.4s infinite;
+}
+
+.lingkaran::after {
+  animation-delay: 1.2s;
+}
+
+/* hati kecil melayang naik */
+.hati {
+  position: absolute;
+  bottom: 0;
+  z-index: 3;
+  color: #e5243b;
+  font-size: 22px;
+  opacity: 0;
+  animation: naik 3s infinite;
+}
+
+.hati1 {
+  left: -20px;
+}
+
+.hati2 {
+  left: 70px;
+  animation-delay: 1s;
+}
+
+.hati3 {
+  right: -20px;
+  animation-delay: 2s;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+.loncat {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.loncat a {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #e6dcf7;
+  color: #1f5f5b;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 25px;
+}
+
+.loncat a:hover {
+  background-color: #ff9f80;
+}
+
+/* 2 foto sebelahan */
+.foto-dua {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.foto-dua div {
+  flex: 1;
+}
+
+.foto-dua img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@keyframes detak {
+  0%, 60%, 100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.12);
+  }
+  30% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes gelombang {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes naik {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px);
+    opacity: 0;
+  }
+}
+
+.poin-lebar {
+  grid-column: 1 / -1;
+}
+
+.sub-judul-kasus {
+  margin-top: 5px;
+  color: white;
+  font-weight: normal;
+}
+
+.poin p {
+  line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+  .foto-dua,
+  .poster-video {
+    flex-direction: column;
+  }
+  .grid-poin {
+    grid-template-columns: 1fr;
+  }
+  .atas-penjelasan,
+  .dua-kolom {
+    flex-direction: column;
+  }
+  .kolom-foto img {
+    height: 200px;
+    flex: none;
+  }
+}

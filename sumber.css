@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #e3f6ee;
+  background-image: url("gambar/bgdaftarpustaka.jpg.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* menu */
+.menu-atas {
+  background-color: #1f5f5b;
+  text-align: center;
+  padding: 25px;
+}
+
+.menu-atas a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.menu-atas a:hover {
+  background-color: #ff9f80;
+  color: #1f5f5b;
+}
+
+.menu-atas a.aktif {
+  background-color: #b9a3e3;
+  color: #1f5f5b;
+}
+
+/* banner */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  background-color: #b9a3e3;
+}
+
+.tulisan-banner {
+  position: absolute;
+  left: 40px;
+  bottom: 25px;
+  color: white;
+  text-shadow: 2px 2px 4px #1f5f5b;
+}
+
+.isi {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* footer */
+.footer {
+  background-color: #1f5f5b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.intro-pustaka {
+  background-color: #e6dcf7;
+  border-left: 10px solid #b9a3e3;
+  border-radius: 12px;
+  padding: 5px 25px 10px 25px;
+  margin-bottom: 25px;
+}
+
+.intro-pustaka h2 {
+  color: #1f5f5b;
+}
+
+/* daftar sumber */
+.daftar-pustaka {
+  background-color: white;
+  border-top: 8px solid #ff9f80;
+  border-radius: 15px;
+  padding: 15px 25px 15px 55px;
+  margin: 0;
+}
+
+.daftar-pustaka li {
+  padding: 14px 0;
+  border-bottom: 1px dashed #b9a3e3;
+}
+
+.judul-sumber {
+  font-weight: bold;
+  color: #1f5f5b;
+}
+
+.info-sumber {
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+.daftar-pustaka a {
+  color: #3d5fc4;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.catatan-akses {
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ===== menu utama ===== */
+.menu-atas {
+  background-color: #1f5f5b;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.menu-atas a,
+.menu-atas .induk {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.menu-atas a:hover,
+.menu-atas .induk:hover {
+  background-color: #ff9f80;
+  color: #1f5f5b;
+}
+
+/* menu halaman yang lagi dibuka */
+.menu-atas a.aktif,
+.menu-atas .induk.aktif {
+  background-color: #b9a3e3;
+  color: #1f5f5b;
+}
+
+/* ===== dropdown ===== */
+.dropdown {
+  display: inline-block;
+  position: relative;
+}
+
+/* SDG 13, SDG 3, Kerjasama: cuma tulisan, tidak bisa diklik */
+.induk {
+  cursor: default;
+}
+
+.isi-dropdown {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  min-width: 300px;
+  background-color: #1f5f5b;
+  text-align: left;
+  border-radius: 0 0 10px 10px;
+}
+
+.isi-dropdown a {
+  display: block;
+  font-size: 16px;
+  border-radius: 0;
+}
+
+/* muncul kalau mouse diarahkan ke menu */
+.dropdown:hover .isi-dropdown {
+  display: block;
+}
+
+/* ===== animasi loading ===== */
+.loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #e3f6ee;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #1f5f5b;
+  font-weight: bold;
+  animation: hilang 0.5s 1.2s forwards;
+}
+
+.roda {
+  width: 150px;
+  height: 150px;
+  animation: putar 2s linear infinite;
+}
+
+@keyframes putar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hilang {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
